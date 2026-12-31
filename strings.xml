@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">કોમલ AI</string>
+    <string name="subtitle">તમારો ગુજરાતી વોઇસ મોબાઈલ આસિસ્ટન્ટ</string>
+    <string name="accessibility_service_desc">કોમલ AI ને વોઇસથી હોમ, બેક અને નોટિફિકેશન જેવા સુરક્ષિત નેવિગેશન કામ કરવાની મંજૂરી આપે છે.</string>
+    <string name="tap_to_speak">બોલવા માટે દબાવો</string>
+    <string name="listening">સાંભળી રહી છું...</string>
+</resources>
